@@ -1,3 +1,5 @@
+Official implementation from [GaoLab-BioAI](https://github.com/GaoLab-BioAI) ([GitHub Organization](https://github.com/GaoLab-BioAI)), Center for Immune Ageing and Rejuvenation, The First Affiliated Hospital of Chongqing Medical University.
+
 # CellNura
 
 A nucleus representation-aware deep learning framework for nucleus classification in histopathology.
