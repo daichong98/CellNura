@@ -1,0 +1,47 @@
+{
+  "release_id": "cellnura-v3.7",
+  "delivery_profile": "code-only",
+  "path_base": "..",
+  "paths": {
+    "artifacts": "artifacts",
+    "split_manifest": "artifacts/training_split_manifest.csv",
+    "image_index": "data/image_index.csv",
+    "segmentation_index": "data/segmentation_index.csv",
+    "training_ground_truth": "data/training_ground_truth.csv",
+    "swin_checkpoint": "weights/swin_base_patch4_window12_384_22k.pth",
+    "mobilevit_checkpoint": "weights/mobilevitv3_xs",
+    "output_root": "outputs"
+  },
+  "backbones": {
+    "swin": {
+      "model": "swin_base_patch4_window12_384",
+      "sha256": "70812ab6b0a7a38712409d13976df9431632466eaacf991d5e90d9a1e91f3ab1",
+      "features": 1024,
+      "resize": 384,
+      "interpolation": "LANCZOS",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "mobilevit": {
+      "source": "https://huggingface.co/apple/mobilevit-x-small",
+      "architecture": "MobileViTForImageClassification",
+      "features": 96,
+      "crop_resize": 64,
+      "interpolation": "BILINEAR",
+      "channel_policy": "historical_v35_opencv_png_roundtrip",
+      "file_sha256": {
+        "config.json": "44300d199ca851a29d795ae72cd30c84280967b3b4974cf39f516789d6676f86",
+        "model.safetensors": "084348bc0fec1d69406831d5edcf58eaad4b9c4f406a32f6ed962c5d41747c72",
+        "preprocessor_config.json": "a180a6fd1decb7352684634f45c22f2057bb17fcb7d54b0eade99f8f5187fb6b"
+      }
+    }
+  }
+}
